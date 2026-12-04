@@ -1,0 +1,19 @@
+# Скомпилированные файлы (сборка)
+*.exe
+*.o
+*.obj
+*.out
+
+# Папки сборки
+build/
+cmake-build-debug/
+
+# Настройки среды разработки (VS Code, CLion, Visual Studio)
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+
+# Тестовые файлы, создаваемые во время работы программы
+*.huff
+*.txt
